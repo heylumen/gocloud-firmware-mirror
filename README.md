@@ -2,8 +2,8 @@
 
 > 高恪（GOCLOUD）**路由器、无线 AP、x86 软路由**的固件归档镜像。
 >
-> **归档源**：**54 个型号 / 1,555 个固件 + 132 个清单/文档 = 1,687 文件 / 21.73 GB**（统计日期 2026-12-30）。
-> **发布副本**：单文件 **20.30 GB**；旧整包 zip **21.72 GB**；两者并存，合计约 **42.02 GB**。
+> **归档源**：**56 个型号 / 1,561 个固件 + 132 个清单/文档 = 1,693 文件 / 21.93 GB**（统计日期 2026-12-30）。
+> **发布副本**：单文件 **20.50 GB**；旧整包 zip **21.92 GB**；两者并存，合计约 **42.42 GB**。
 >
 > **固件版权归高恪（GOCLOUD）及各自权利人所有**；最新版本请以厂商官方为准。
 > 官网：<http://www.gocloud.cn/>
@@ -42,10 +42,10 @@
 
 ## 三、支持型号
 
-> 归档中**实际有文件的 54 个型号**；完整列表与版本见 [MODEL_INDEX.md](MODEL_INDEX.md)。
+> 归档中**实际有文件的 56 个型号**；完整列表与版本见 [MODEL_INDEX.md](MODEL_INDEX.md)。
 
 - **RN1200（MTK）**：`S1A` / `S1A_8M` / `S1B` / `S2A` / `S2A_WL` / `S3A`
-- **RN8000 / x86**：`SX1000` / `SX1100` / `SX1200` / `SX2000`；`RN8000` / `RN9800T`
+- **RN8000 / x86**：`SX1000` / `SX1064`（云机房版） / `SX1100` / `SX1200` / `SX2000` / `SX2064`（云机房版）；`RN8000` / `RN9800T`
 - **RE / RH / NX / R**：`RE50G` / `RE80G` / `RE100G` / `RE150G` / `RE300G` / `RE304G` / `RE306G` / `RE307G` / `RE500G` / `RE1000G` / `RE8500`；`RH30GP` / `RH80GP`；`NX300` / `NX300T`；`R10` ~ `R40`
 - **无线 AP**：`AH-C1` / `AH-C2` / `AH-C3` / `AH-W1` / `AH-W2` / `AH-W3` / `AH-W3V2`；`GC-AK` 全系；`GC-AX1800CG` / `GC-AX1800MG`
 - **AP 板卡**：`S1A_AP` / `S3A_AP`
@@ -92,8 +92,8 @@ certutil -hashfile GOCLOUD-S3A-5.2.2.22550.bin.web SHA256
 
 ```text
 README.md                 本文件
-MODEL_INDEX.md / .csv     54 型号 / 1,555 固件索引（含 MD5/SHA256）
-SINGLE_FILE_INDEX.md      54 个 single-<型号> Release 入口
+MODEL_INDEX.md / .csv     56 型号 / 1,561 固件索引（含 MD5/SHA256）
+SINGLE_FILE_INDEX.md      56 个 single-<型号> Release 入口
 ```
 
 ## 七、Release 与 tag
@@ -105,9 +105,9 @@ SINGLE_FILE_INDEX.md      54 个 single-<型号> Release 入口
 | `base` | 底包 / 安装镜像 |
 | `ap` | AP 板卡整包 |
 | `wifi-ap` | 无线 AP 整包 |
-| `single-<型号>` | 该型号全部固件的单文件（54 个） |
+| `single-<型号>` | 该型号全部固件的单文件（56 个） |
 
-当前共 **61 个 Release**（7 个整包/清单 + 54 个单文件）；普通用户只需看固件整包与单文件。单文件入口见 [SINGLE_FILE_INDEX.md](SINGLE_FILE_INDEX.md)。
+当前共 **63 个 Release**（7 个整包/清单 + 56 个单文件）；普通用户只需看固件整包与单文件。单文件入口见 [SINGLE_FILE_INDEX.md](SINGLE_FILE_INDEX.md)。
 
 ## 八、更新说明
 
@@ -131,8 +131,8 @@ SINGLE_FILE_INDEX.md      54 个 single-<型号> Release 入口
 **Q5：校验失败怎么办？**  
 重新下载；仍不一致不要刷，附上型号、版本、`sha256` 提 Issue。
 
-**Q6：为什么有 61 个 Release？**  
-7 个是整包/清单，54 个是每型号一个 `single-<型号>`；普通下载按索引进入即可。
+**Q6：为什么有 63 个 Release？**  
+7 个是整包/清单，56 个是每型号一个 `single-<型号>`；普通下载按索引进入即可。
 
 ## 十、官方链接
 
