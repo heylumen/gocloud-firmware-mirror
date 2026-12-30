@@ -2,7 +2,7 @@
 
 > 每个型号一个 `single-<型号>` Release，内含该型号全部固件的**单文件**；
 > 整包 zip 仍保留在 `stable` / `beta` / `base` / `ap` 等旧 Release，链接不变。
-> 共 **54 个 Release / 1555 个固件 / 20.30 GB**。
+> 共 **56 个 Release / 1561 个固件 / 20.50 GB**。
 
 > 用法：先在 [MODEL_INDEX.md](MODEL_INDEX.md) 确认型号与版本，再到下表的单文件 Release 里按文件名下载；
 > 只想整包收藏的，继续用旧 zip Release。
@@ -38,16 +38,16 @@
 | R40 | [single-r40](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-r40) | 1 | 0.01 |
 | RE1000G | [single-re1000g](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re1000g) | 2 | 0.03 |
 | RE100G | [single-re100g](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re100g) | 2 | 0.02 |
-| RE150G | [single-re150g](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re150g) | 11 | 0.13 |
+| RE150G | [single-re150g](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re150g) | 12 | 0.14 |
 | RE300G | [single-re300g](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re300g) | 2 | 0.03 |
 | RE304G | [single-re304g](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re304g) | 19 | 0.28 |
 | RE306G | [single-re306g](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re306g) | 2 | 0.03 |
 | RE307G | [single-re307g](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re307g) | 1 | 0.01 |
 | RE500G | [single-re500g](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re500g) | 3 | 0.04 |
 | RE50G | [single-re50g](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re50g) | 2 | 0.02 |
-| RE80G | [single-re80g](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re80g) | 20 | 0.22 |
+| RE80G | [single-re80g](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re80g) | 22 | 0.24 |
 | RE8500 | [single-re8500](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-re8500) | 3 | 0.05 |
-| RH30GP | [single-rh30gp](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-rh30gp) | 2 | 0.02 |
+| RH30GP | [single-rh30gp](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-rh30gp) | 3 | 0.03 |
 | RH80GP | [single-rh80gp](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-rh80gp) | 2 | 0.02 |
 | RN8000 | [single-rn8000](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-rn8000) | 6 | 0.09 |
 | RN9800T | [single-rn9800t](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-rn9800t) | 2 | 0.03 |
@@ -60,9 +60,11 @@
 | S3A | [single-s3a](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-s3a) | 205 | 2.27 |
 | S3A_AP | [single-s3a_ap](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-s3a_ap) | 13 | 0.09 |
 | SX1000 | [single-sx1000](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-sx1000) | 107 | 2.29 |
+| SX1064 | [single-sx1064](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-sx1064) | 1 | 0.08 |
 | SX1100 | [single-sx1100](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-sx1100) | 87 | 1.55 |
 | SX1200 | [single-sx1200](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-sx1200) | 166 | 3.42 |
 | SX2000 | [single-sx2000](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-sx2000) | 14 | 0.88 |
+| SX2064 | [single-sx2064](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-sx2064) | 1 | 0.08 |
 
 ---
 
