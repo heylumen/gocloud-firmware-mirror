@@ -2,7 +2,7 @@
 
 > 每个型号一个 `single-<型号>` Release，内含该型号全部固件的**单文件**；
 > 整包 zip 仍保留在 `stable` / `beta` / `base` / `ap` 等旧 Release，链接不变。
-> 共 **54 个 Release / 1550 个固件 / 20.00 GB**。
+> 共 **54 个 Release / 1555 个固件 / 20.30 GB**。
 
 > 用法：先在 [MODEL_INDEX.md](MODEL_INDEX.md) 确认型号与版本，再到下表的单文件 Release 里按文件名下载；
 > 只想整包收藏的，继续用旧 zip Release。
@@ -59,10 +59,10 @@
 | S2A_WL | [single-s2a_wl](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-s2a_wl) | 154 | 1.62 |
 | S3A | [single-s3a](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-s3a) | 205 | 2.27 |
 | S3A_AP | [single-s3a_ap](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-s3a_ap) | 13 | 0.09 |
-| SX1000 | [single-sx1000](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-sx1000) | 104 | 2.12 |
+| SX1000 | [single-sx1000](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-sx1000) | 107 | 2.29 |
 | SX1100 | [single-sx1100](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-sx1100) | 87 | 1.55 |
 | SX1200 | [single-sx1200](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-sx1200) | 166 | 3.42 |
-| SX2000 | [single-sx2000](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-sx2000) | 12 | 0.76 |
+| SX2000 | [single-sx2000](https://github.com/heylumen/gocloud-firmware-mirror/releases/tag/single-sx2000) | 14 | 0.88 |
 
 ---
 
